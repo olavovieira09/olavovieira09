@@ -1,5 +1,7 @@
 
-# Olavo Vieira Barreto
+<p align="center">
+  <img src="./assets/matrix-olavo.svg" width="100%">
+</p>
 
 <h3 align="center">Full Stack Developer in Progress 🚀</h3>
 
